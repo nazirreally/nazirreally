@@ -14,6 +14,10 @@
 <text x="762" y="94" font-size="38" fill="#FAFAFA" font-weight="700">0</text>
 <text x="853" y="86" font-size="13" fill="#A1A1AA" font-weight="700">TOTAL REPO FORKS</text>
 <text x="24" y="148" font-size="14" fill="#A1A1AA" font-weight="700">CONTRIBUTION INTENSITY / LAST 365 DAYS</text>
+<rect x="24" y="176" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
+<rect x="24" y="189" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
+<rect x="24" y="202" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
+<rect x="24" y="215" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
 <rect x="24" y="228" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
 <rect x="24" y="241" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
 <rect x="37" y="163" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
@@ -362,23 +366,19 @@
 <rect x="674" y="163" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
 <rect x="674" y="176" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
 <rect x="674" y="189" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
-<rect x="674" y="202" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
-<rect x="674" y="215" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
-<rect x="674" y="228" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
-<rect x="674" y="241" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
-<rect x="687" y="163" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
-<rect x="687" y="176" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
-<rect x="687" y="189" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
-<rect x="687" y="202" width="10" height="10" rx="3" fill="#EF4444" stroke="none"/>
-<rect x="687" y="215" width="10" height="10" rx="3" fill="#EF4444" stroke="none"/>
-<rect x="687" y="228" width="10" height="10" rx="3" fill="#B91C1C" stroke="none"/>
-<rect x="687" y="241" width="10" height="10" rx="3" fill="#EF4444" stroke="none"/>
-<rect x="700" y="163" width="10" height="10" rx="3" fill="#EF4444" stroke="none"/>
-<rect x="700" y="176" width="10" height="10" rx="3" fill="#B91C1C" stroke="none"/>
-<rect x="700" y="189" width="10" height="10" rx="3" fill="#EF4444" stroke="none"/>
-<rect x="700" y="202" width="10" height="10" rx="3" fill="#7F1D1D" stroke="none"/>
-<rect x="700" y="215" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
-<rect x="700" y="228" width="10" height="10" rx="3" fill="#7F1D1D" stroke="none"/>
+<rect x="674" y="202" width="10" height="10" rx="3" fill="#EF4444" stroke="none"/>
+<rect x="674" y="215" width="10" height="10" rx="3" fill="#EF4444" stroke="none"/>
+<rect x="674" y="228" width="10" height="10" rx="3" fill="#B91C1C" stroke="none"/>
+<rect x="674" y="241" width="10" height="10" rx="3" fill="#EF4444" stroke="none"/>
+<rect x="687" y="163" width="10" height="10" rx="3" fill="#EF4444" stroke="none"/>
+<rect x="687" y="176" width="10" height="10" rx="3" fill="#B91C1C" stroke="none"/>
+<rect x="687" y="189" width="10" height="10" rx="3" fill="#EF4444" stroke="none"/>
+<rect x="687" y="202" width="10" height="10" rx="3" fill="#7F1D1D" stroke="none"/>
+<rect x="687" y="215" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
+<rect x="687" y="228" width="10" height="10" rx="3" fill="#7F1D1D" stroke="none"/>
+<rect x="687" y="241" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
+<rect x="700" y="163" width="10" height="10" rx="3" fill="#27272A" stroke="none"/>
+<rect x="700" y="176" width="10" height="10" rx="3" fill="#581C1C" stroke="none"/>
 <text x="24" y="270" font-size="12" fill="#A1A1AA" font-weight="400">Less</text>
 <rect x="61" y="259" width="11" height="11" rx="3" fill="#27272A" stroke="none"/>
 <rect x="76" y="259" width="11" height="11" rx="3" fill="#581C1C" stroke="none"/>
@@ -391,27 +391,27 @@
 <text x="752" y="169" font-size="13" fill="#FAFAFA" font-weight="400">Python</text>
 <text x="1030" y="169" font-size="13" fill="#A1A1AA" font-weight="400">80.6%</text>
 <rect x="752" y="174" width="332" height="7" rx="3" fill="#27272A" stroke="none"/>
-<rect x="752" y="174" width="267.43343232426815" height="7" rx="3" fill="#EF4444" stroke="none"/>
+<rect x="752" y="174" width="267.61975020587425" height="7" rx="3" fill="#EF4444" stroke="none"/>
 <text x="752" y="201" font-size="13" fill="#FAFAFA" font-weight="400">JavaScript</text>
 <text x="1030" y="201" font-size="13" fill="#A1A1AA" font-weight="400">9.5%</text>
 <rect x="752" y="206" width="332" height="7" rx="3" fill="#27272A" stroke="none"/>
-<rect x="752" y="206" width="31.671492331356955" height="7" rx="3" fill="#A1A1AA" stroke="none"/>
+<rect x="752" y="206" width="31.580098819654133" height="7" rx="3" fill="#A1A1AA" stroke="none"/>
 <text x="752" y="233" font-size="13" fill="#FAFAFA" font-weight="400">HTML</text>
 <text x="1030" y="233" font-size="13" fill="#A1A1AA" font-weight="400">3.8%</text>
 <rect x="752" y="238" width="332" height="7" rx="3" fill="#27272A" stroke="none"/>
-<rect x="752" y="238" width="12.723663880467585" height="7" rx="3" fill="#A1A1AA" stroke="none"/>
+<rect x="752" y="238" width="12.686947570683502" height="7" rx="3" fill="#A1A1AA" stroke="none"/>
 <text x="752" y="265" font-size="13" fill="#FAFAFA" font-weight="400">Jupyter Notebook</text>
 <text x="1030" y="265" font-size="13" fill="#A1A1AA" font-weight="400">3.4%</text>
 <rect x="752" y="270" width="332" height="7" rx="3" fill="#27272A" stroke="none"/>
-<rect x="752" y="270" width="11.252165355008104" height="7" rx="3" fill="#A1A1AA" stroke="none"/>
+<rect x="752" y="270" width="11.219695306066429" height="7" rx="3" fill="#A1A1AA" stroke="none"/>
 <text x="752" y="297" font-size="13" fill="#FAFAFA" font-weight="400">R</text>
 <text x="1030" y="297" font-size="13" fill="#A1A1AA" font-weight="400">1.5%</text>
 <rect x="752" y="302" width="332" height="7" rx="3" fill="#27272A" stroke="none"/>
-<rect x="752" y="302" width="5.072557028757841" height="7" rx="3" fill="#A1A1AA" stroke="none"/>
+<rect x="752" y="302" width="5.057919297282459" height="7" rx="3" fill="#A1A1AA" stroke="none"/>
 <text x="752" y="329" font-size="13" fill="#FAFAFA" font-weight="400">Other</text>
 <text x="1030" y="329" font-size="13" fill="#A1A1AA" font-weight="400">1.2%</text>
 <rect x="752" y="334" width="332" height="7" rx="3" fill="#27272A" stroke="none"/>
-<rect x="752" y="334" width="3.8466890801413633" height="7" rx="3" fill="#A1A1AA" stroke="none"/>
+<rect x="752" y="334" width="3.8355888004391985" height="7" rx="3" fill="#A1A1AA" stroke="none"/>
 <text x="24" y="369" font-size="12" fill="#A1A1AA" font-weight="700">PUBLIC OWNED NON-FORK, NON-ARCHIVED REPOSITORIES</text>
-<text x="24" y="393" font-size="13" fill="#A1A1AA" font-weight="400">Source: GitHub REST + public contribution calendar · UTC 2026-11-27</text>
+<text x="24" y="393" font-size="13" fill="#A1A1AA" font-weight="400">Source: GitHub REST + public contribution calendar · UTC 2026-11-30</text>
 </g></svg>
