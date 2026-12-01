@@ -11,9 +11,9 @@ import xml.etree.ElementTree as ET
 USER = "nazirreally"
 TARGET = Path("assets/obsidian-intelligence.svg")
 BG, CARD, BORDER, RED, HI, WHITE, MUTED = (
-    "#09090B", "#18181B", "#27272A", "#B91C1C", "#EF4444", "#FAFAFA", "#A1A1AA"
+    "#F4F6F7", "#FFFFFF", "#D2E1E2", "#008E98", "#00A5AF", "#111719", "#42686B"
 )
-LEVELS = ["#27272A", "#581C1C", "#7F1D1D", RED, HI]
+LEVELS = ["#D2E1E2", "#C9EDEF", "#75CED3", RED, HI]
 
 
 def get(url):

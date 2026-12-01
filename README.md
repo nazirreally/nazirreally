@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero-white-blue.svg" width="100%" alt="Nazir Ali Khan — Data Engineering, Analytics &amp; BI, Backend Systems"/>
+<img src="assets/hero-white-blue.svg" width="100%" alt="Nazir Ali Khan — Data Engineering, Analytics &amp; BI, Backend Systems; teal and white conceptual dashboard design"/>
 
 **Data Engineering · Analytics &amp; BI · Backend Systems**
 
